@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "device_id": "box_001",
+  "boot_id": "b70ed32441014a539abf53bfcd330a01",
+  "ts": "2026-12-21T10:00:00Z",
+  "event_id": "e1",
+  "severity": "info",
+  "code": "boot",
+  "asset_id": "hub"
+}

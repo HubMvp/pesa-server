@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "device_id": "box_001",
+  "boot_id": "b70ed32441014a539abf53bfcd330a01",
+  "online": true,
+  "fw": "0.1.0",
+  "time_ok": false,
+  "mode": "MONITOR_ONLY"
+}

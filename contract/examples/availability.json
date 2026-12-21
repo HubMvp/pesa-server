@@ -1,0 +1,11 @@
+{
+  "v": 1,
+  "device_id": "box_001",
+  "boot_id": "b70ed32441014a539abf53bfcd330a01",
+  "ts": "2026-12-21T10:00:00Z",
+  "valid_until": "2026-12-21T10:00:20Z",
+  "up_w": 0,
+  "down_w": 0,
+  "duration_s": 0,
+  "reason": "monitor_only"
+}

@@ -1,0 +1,23 @@
+{
+  "v": 1,
+  "device_id": "box_001",
+  "boot_id": "b70ed32441014a539abf53bfcd330a01",
+  "seq": 42,
+  "ts": "2026-12-21T10:00:00Z",
+  "points": [
+    {
+      "asset_id": "hyd_01",
+      "key": "ac_w",
+      "value": 4200,
+      "q": "good",
+      "age_ms": 230
+    },
+    {
+      "asset_id": "pcc",
+      "key": "grid_w",
+      "value": -1200,
+      "q": "good",
+      "age_ms": 310
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "device_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]{1,48}$"
+    },
+    "boot_id": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{32}$"
+    },
+    "command_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "asset_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]{1,48}$"
+    },
+    "kind": {
+      "enum": [
+        "set_ac_limit_w",
+        "set_battery_w",
+        "set_grid_w",
+        "release"
+      ]
+    },
+    "value": {
+      "type": "integer"
+    },
+    "issued_at": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "valid_until": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "target_command_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    }
+  },
+  "required": [
+    "v",
+    "device_id",
+    "boot_id",
+    "command_id",
+    "seq",
+    "asset_id",
+    "kind",
+    "issued_at",
+    "valid_from",
+    "valid_until",
+    "source"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "command",
+  "if": {
+    "properties": {
+      "kind": {
+        "const": "release"
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "target_command_id"
+    ],
+    "not": {
+      "required": [
+        "value"
+      ]
+    }
+  },
+  "else": {
+    "required": [
+      "value"
+    ],
+    "not": {
+      "required": [
+        "target_command_id"
+      ]
+    }
+  }
+}

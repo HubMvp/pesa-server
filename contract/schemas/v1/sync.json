@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "v": {
+      "const": 1
+    },
+    "device_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_-]{1,48}$"
+    },
+    "config_rev": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "plan_rev": {
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "v",
+    "device_id",
+    "config_rev",
+    "plan_rev"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "sync"
+}
